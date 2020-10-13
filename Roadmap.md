@@ -6,14 +6,13 @@ The list below is ordered by priority. We are regularly evaluating the current p
 ## Roadmap and current development
 ### Current development
 - Notification panel
-- Tooltip positioning enhancements
-- Danger button
+- Small stage
+- Expansion panel extra light
 
 ### Roadmap
-
 - Avatar
-- Small stage
-- Open source documentation fixes and enhancements
 - Selection Menu
-- Expansion panel extra light
+- Mini Badge
+- New date adapters (alternatives to moment)
+- Sidepanel enhancements
 - Table enhancements
