@@ -5,9 +5,7 @@ The list below is ordered by priority. We are regularly evaluating the current p
 
 ## Roadmap and current development
 ### Current development
-- Notification panel
-- Small stage
-- Expansion panel extra light
+
 
 ### Roadmap
 - Avatar
