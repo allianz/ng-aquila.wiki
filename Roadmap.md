@@ -5,12 +5,15 @@ The list below is ordered by priority. We are regularly evaluating the current p
 
 ## Roadmap and current development
 ### Current development
+- Shadow DOM support (keyboard focus styles)
+- RTL Improvements
+- Documentation improvements
 
 
 ### Roadmap
 - Avatar
-- Selection Menu
 - Mini Badge
 - New date adapters (alternatives to moment)
+- Selection Menu
 - Sidepanel enhancements
 - Table enhancements
