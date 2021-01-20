@@ -5,15 +5,14 @@ The list below is ordered by priority. We are regularly evaluating the current p
 
 ## Roadmap and current development
 ### Current development
-- Shadow DOM support (keyboard focus styles)
-- RTL Improvements
-- Documentation improvements
-
+- Sidepanel enhancements
+- Online Aquila training
+- Update to Angular 11
+- High contrast fixes
 
 ### Roadmap
-- Avatar
-- Mini Badge
 - New date adapters (alternatives to moment)
 - Selection Menu
-- Sidepanel enhancements
+- Indicator improvements
 - Table enhancements
+
