@@ -7,7 +7,6 @@ The list below is ordered by priority. We are regularly evaluating the current p
 ### Current development
 - Sidepanel enhancements
 - Online Aquila training
-- Update to Angular 11
 - High contrast fixes
 
 ### Roadmap
