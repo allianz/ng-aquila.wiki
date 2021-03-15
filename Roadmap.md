@@ -9,15 +9,11 @@ The list below is ordered by priority. We are regularly evaluating the current p
 
 ## Roadmap and current development
 ### Current development
-- Sidepanel enhancements
 - Phone input
-- Expert theme for comparison table
-- Improved accessibility for tree component
+- Enhanced tabs (new responsive behavior)
 
 ### Roadmap
-- New date adapters (alternatives to moment)
-- Selection Menu
-- Indicator improvements
 - Table enhancements
-- Enhanced tabs
+- Sketch 2.0 updates
+- Retail selectable card
 
