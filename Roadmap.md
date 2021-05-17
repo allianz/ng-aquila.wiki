@@ -9,11 +9,12 @@ The list below is ordered by priority. We are regularly evaluating the current p
 
 ## Roadmap and current development
 ### Current development
-- Phone input
-- Enhanced tabs (new responsive behavior)
+- Table enhancements: Sticky table column, swipebar
+- Retail selectable card
+- Sketch 2.0 updates
 
 ### Roadmap
-- Table enhancements
-- Sketch 2.0 updates
-- Retail selectable card
+- Enhanced tabs (new responsive behavior)
+- Dropdown performance optimizations
+
 
