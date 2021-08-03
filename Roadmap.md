@@ -9,12 +9,9 @@ The list below is ordered by priority. We are regularly evaluating the current p
 
 ## Roadmap and current development
 ### Current development
-- Table enhancements: Sticky table column, swipebar
-- Retail selectable card
-- Sketch 2.0 updates
+- Update to Angular 12
 
 ### Roadmap
-- Enhanced tabs (new responsive behavior)
-- Dropdown performance optimizations
+- New Dropdown UI
 
 
