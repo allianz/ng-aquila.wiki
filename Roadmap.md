@@ -5,39 +5,30 @@ The list below is ordered by priority. We are regularly evaluating the current p
 
 # Roadmap 
 
-**We want to build a high-quality library that users trust**
+**We want to build a high-quality UI library that users trust**
 
 ## Roadmap and current development
 ### Current development
 
-#### New dropdown UI
-Enhanced dropdown that provides a better UX for long multi-select use cases.
-
 #### Squash bugs 🐞 
 During the vacation phase and during the Angular 12 update the number of bugs increased. We want to significantly reduce the number of bugs again.
 
+#### Migration to Github.com/allianz
+We are migrating our repository to the Allianz organisation on Github.
+
+#### Prepare for Angular 14
+We are starting to prepare for the upcoming migration.
+
+#### Sketch alignment
+There are several enhancements to the global Sketch library, which we need to implement into Angular NDBX.
 
 ### Roadmap
 
-#### Time Schedule component
-An extension of the date picker to allow for scheduling meetings. 
-
-#### Design update
-There are several enhancements to the global design (Az internal), which we need to implement.
-
-#### Improve shadow DOM support
-You can already use Aquila components within a shadow DOM. There are, however, some cases that are not trivial to setup (e.g., popovers) and we still have some edge cases with bugs. With this initiative we want to make usage of Angular NDBX with shadow DOM use cases easier.
-
-#### Angular 13 update
-Update to Angular 13, which is estimated to land around November (tbc). With this switch we will provide the libraries through ivy instead of view engine. 
-
-#### Remove technical debt when IE11 and view engine are removes (Angular 13 update)
-With Angular 13 IE11 support will be dropped and also view engine support. With this we need to clean up any code that was needed because of IE11 or view engine compatibility. 
-
-#### Accessibility improvements
-Currently an accessibility check is on-going. With this item we want to reserve some time to improve any accessibility topics we might still have. 
+#### Nexus migration
+We are migrating our packages to a new repository. We will keep you posted on the changes.
 
 #### Increase automation
-Automate housekeeping tasks like updating dependencies or performing an npm audit. Automate the release for ng-aquila further. 
+Automate housekeeping tasks like updating dependencies or performing an npm audit. Automate the release for ng-aquila and ngx-ndbx further. 
 
-
+#### Time Schedule component
+An extension of the date picker to allow for scheduling meetings. 
