@@ -10,14 +10,14 @@ The list below is ordered by priority. We are regularly evaluating the current p
 ## Roadmap and current development
 ### Current development
 
+#### Migrate for Angular 14
+We are working on the Angular 14 migration.
+
+#### Migration to npmjs.org/allianz
+We are migrating our new packages to the npm organisation.
+
 #### Squash bugs 🐞 
 During the vacation phase and during the Angular 12 update the number of bugs increased. We want to significantly reduce the number of bugs again.
-
-#### Migration to Github.com/allianz
-We are migrating our repository to the Allianz organisation on Github.
-
-#### Prepare for Angular 14
-We are starting to prepare for the upcoming migration.
 
 #### Sketch alignment
 There are several enhancements to the global Sketch library, which we need to implement into Angular NDBX.
@@ -31,4 +31,5 @@ We are migrating our packages to a new repository. We will keep you posted on th
 Automate housekeeping tasks like updating dependencies or performing an npm audit. Automate the release for ng-aquila and ngx-ndbx further. 
 
 #### Time Schedule component
-An extension of the date picker to allow for scheduling meetings. 
+An extension of the date picker to allow for scheduling meetings.
+
