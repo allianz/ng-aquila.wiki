@@ -9,9 +9,6 @@ The list below is ordered by priority. We are regularly evaluating the current p
 
 ### Current development
 
-#### Angular 15
-Update to Angular 15.
-
 #### Migrate untyped forms
 Update occurrences in examples.
 
