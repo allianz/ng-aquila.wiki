@@ -12,9 +12,6 @@ The list below is ordered by priority. We are regularly evaluating the current p
 ## Roadmap and current development
 ### Current development
 
-#### PI 2023.1 stories 
-Close the PI issues ([PI 2023.1](https://github.developer.allianz.io/ilt/ngx-ndbx/milestone/22))
-
 #### Migrate untyped forms to typed forms
 Update occurrences in examples.
 
@@ -22,9 +19,6 @@ Update occurrences in examples.
 
 #### Increase automation
 Automate housekeeping tasks like updating dependencies or performing an npm audit. Automate the release for ng-aquila and ngx-ndbx further. 
-
-#### Allianz One design system
-Implement and migrate to a new design system.
 
 #### Leverage new Angular 15 features
 We want to update our library with features such as Image directive, Standalone components, Directive composition and CDK updates.
