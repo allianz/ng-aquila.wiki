@@ -10,16 +10,13 @@ The list below is ordered by priority. We are regularly evaluating the current p
 ## Roadmap and current development
 ### Current development
 
+#### Date mask
+Research possible solutions for masked input of dates.
+
 #### Allianz One design system
 Implement and migrate to a new design system.
 
 ### Roadmap (future)
-
-#### Date mask
-Research possible solutions for masked input of dates.
-
-#### Container-aware grid
-Research possible solutions for container-aware grids.
 
 #### Github actions
 Add GitHub actions for tickets housekeeping, release notes, etc.
