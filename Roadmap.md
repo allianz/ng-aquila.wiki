@@ -10,22 +10,13 @@ The list below is ordered by priority. We are regularly evaluating the current p
 ## Roadmap and current development
 ### Current development
 
-#### Date mask
-Research possible solutions for masked input of dates.
-
 #### Allianz One design system
 Implement and migrate to a new design system.
 
+#### Coding with AI, MCP Server
+
+#### Dropdown performance improvements (with virtual scrolling) without breaking changes
+
 ### Roadmap (future)
 
-#### Github actions
-Add GitHub actions for tickets housekeeping, release notes, etc.
 
-#### Automated releases
-Add GitHub actions that would initiate new releases automatically and thus let us move to the weekly release cycle.
-
-#### Progress Indicator improvements
-Implement new A11Y patterns and optimize API.
-
-#### Communication strategy
-Come up with regular release communication strategy.
